@@ -117,6 +117,8 @@ def test_pydantic(query: str, chat_history: list):
 
 
 import re
+import utils.transport
+import utils.session
 if __name__ == '__main__':
     # Sample chat history
     chat_history = [
